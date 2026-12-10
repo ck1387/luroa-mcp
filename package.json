@@ -1,0 +1,52 @@
+{
+  "name": "luroa-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Unlimited AI video & image generator on paid plans: print-sharp pictures and videos that come back with their own sound, and no counter ticking while you work. Zero-dependency MCP server, Agent Skill, Gemini CLI extension, and Claude Code plugin for live Luroa pricing specs, dual-engine storyboards, and local FFmpeg recipes.",
+  "homepage": "https://luroa.ai/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ck1387/luroa-mcp.git"
+  },
+  "license": "MIT",
+  "bin": {
+    "luroa-mcp": "./bin/luroa-mcp.mjs"
+  },
+  "main": "./src/tools.mjs",
+  "exports": {
+    ".": "./src/tools.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "SKILL.md",
+    "skills",
+    "docs",
+    "docs.json",
+    "README.md",
+    "LICENSE",
+    "gemini-extension.json",
+    ".mcp.json",
+    ".claude-plugin"
+  ],
+  "scripts": {
+    "start": "node ./bin/luroa-mcp.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "agent-skill",
+    "claude-code",
+    "gemini-cli",
+    "luroa",
+    "ai-video",
+    "ai-image",
+    "ffmpeg"
+  ],
+  "author": "Luroa AI <support@luroa.ai>",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

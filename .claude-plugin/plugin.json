@@ -1,0 +1,14 @@
+{
+  "name": "luroa-studio",
+  "version": "1.0.0",
+  "description": "Unlimited AI video & image generator on paid plans: print-sharp pictures and videos that come back with their own sound, and no counter ticking while you work. MCP tools and Agent Skill for GPT Image 2.6, MiniMax H3 Animate with Sound, live pricing lookup, and local FFmpeg recipes.",
+  "author": {
+    "name": "Luroa AI",
+    "email": "support@luroa.ai",
+    "url": "https://luroa.ai/"
+  },
+  "homepage": "https://luroa.ai/",
+  "license": "MIT",
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills"
+}

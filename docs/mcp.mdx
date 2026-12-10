@@ -1,0 +1,22 @@
+# Luroa MCP Server & Agent Skill Guide
+
+Unlimited AI video & image generator on paid plans: print-sharp pictures and videos that come back with their own sound, and no counter ticking while you work.
+
+The open-source `ck1387/luroa-mcp` package provides a zero-dependency stdio MCP server and reusable `SKILL.md` workflow guide for Claude Code, Cursor, Windsurf, and Gemini CLI.
+
+## Exposed Tools
+
+- `luroa_live_pricing`: Live fetch and parser for https://luroa.ai/pricing.md
+- `luroa_plan_advisor`: Tier recommender across Starter ($19.90/mo), Creator ($39/mo), Pro ($79/mo), and Studio ($149/mo)
+- `luroa_dual_engine_storyboard`: Multi-shot prompt planner pairing GPT Image 2.6 stills with MiniMax H3 synchronized audio video
+- `luroa_ffmpeg_recipe`: Local CLI command generator mirroring the 4 zero-upload browser tools on [Luroa](https://luroa.ai/)
+- `luroa_llms_directory`: Live canonical URL discovery from https://luroa.ai/llms.txt
+
+## Local Verification
+
+```bash
+git clone https://github.com/ck1387/luroa-mcp.git
+cd luroa-mcp
+npm test
+printf '{"jsonrpc":"2.0","id":1,"method":"tools/list"}\n' | node ./bin/luroa-mcp.mjs
+```

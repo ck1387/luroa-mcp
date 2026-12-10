@@ -1,0 +1,13 @@
+{
+  "name": "luroa-mcp",
+  "version": "1.0.0",
+  "description": "Unlimited AI video & image generator on paid plans: print-sharp pictures and videos that come back with their own sound, and no counter ticking while you work. Dual-engine storyboard planner, live pricing.md lookup, and zero-upload FFmpeg recipe MCP server.",
+  "mcpServers": {
+    "luroa": {
+      "command": "node",
+      "args": [
+        "${extensionPath}/bin/luroa-mcp.mjs"
+      ]
+    }
+  }
+}

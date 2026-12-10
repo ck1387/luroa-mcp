@@ -1,0 +1,23 @@
+{
+  "name": "Luroa Studio Docs",
+  "description": "Unlimited AI video & image generator on paid plans: print-sharp pictures and videos that come back with their own sound, and no counter ticking while you work.",
+  "theme": "#0D8A7B",
+  "sidebar": [
+    [
+      "Overview",
+      "/"
+    ],
+    [
+      "Dual-Engine Workflow",
+      "/dual-engine"
+    ],
+    [
+      "MCP Server & Agent Skill",
+      "/mcp"
+    ],
+    [
+      "Zero-Upload FFmpeg Tools",
+      "/ffmpeg-tools"
+    ]
+  ]
+}

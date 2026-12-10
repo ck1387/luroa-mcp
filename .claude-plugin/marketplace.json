@@ -1,0 +1,20 @@
+{
+  "name": "luroa-studio-marketplace",
+  "owner": {
+    "name": "Luroa AI",
+    "email": "support@luroa.ai"
+  },
+  "metadata": {
+    "description": "Unlimited AI video & image generator on paid plans: print-sharp pictures and videos that come back with their own sound, and no counter ticking while you work.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "luroa-studio",
+      "source": "./",
+      "description": "Live pricing.md parser, dual-engine GPT Image 2.6 + MiniMax H3 storyboard architect, and zero-upload FFmpeg recipe MCP server and Agent Skill.",
+      "version": "1.0.0",
+      "homepage": "https://luroa.ai/"
+    }
+  ]
+}

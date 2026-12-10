@@ -1,0 +1,14 @@
+# Zero-Upload Browser Media Tools & Matching FFmpeg Recipes
+
+Unlimited AI video & image generator on paid plans: print-sharp pictures and videos that come back with their own sound, and no counter ticking while you work.
+
+Every browser utility on [Luroa](https://luroa.ai/) runs locally in WebAssembly / Canvas so video files never leave your machine — no upload, no sign-up, and no watermark:
+
+| Browser Tool | Live URL | Local FFmpeg Equivalent |
+| --- | --- | --- |
+| Video to MP3 (128-320 kbps) | https://luroa.ai/free/video-to-mp3 | `ffmpeg -i clip.mp4 -vn -c:a libmp3lame -b:a 192k audio.mp3` |
+| MP4 to GIF (256-color palette) | https://luroa.ai/free/mp4-to-gif | `ffmpeg -ss 0 -t 5 -i clip.mp4 -vf "fps=15,scale=540:-1:flags=lanczos,split[s0][s1];[s0]palettegen=max_colors=256[p];[s1][p]paletteuse" -loop 0 loop.gif` |
+| Trim Video (Lossless & Exact) | https://luroa.ai/free/trim-video | `ffmpeg -ss 0 -t 10 -i clip.mp4 -c copy trimmed.mp4` |
+| Extract Frames (PNG / JPG / WebP) | https://luroa.ai/free/extract-frames-from-video | `ffmpeg -sseof -0.1 -i clip.mp4 -frames:v 1 -q:v 2 last-frame.jpg` |
+
+Use `luroa_ffmpeg_recipe` in `ck1387/luroa-mcp` to generate parameterized commands for any clip duration, resolution, or frame interval.

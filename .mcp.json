@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "luroa": {
+      "command": "node",
+      "args": [
+        "./bin/luroa-mcp.mjs"
+      ]
+    }
+  }
+}
