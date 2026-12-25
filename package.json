@@ -1,6 +1,6 @@
 {
   "name": "luroa-mcp",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "type": "module",
   "description": "Unlimited AI video & image generator on paid plans: print-sharp pictures and videos that come back with their own sound, and no counter ticking while you work. Zero-dependency MCP server, Agent Skill, Gemini CLI extension, and Claude Code plugin for live Luroa pricing specs, dual-engine storyboards, and local FFmpeg recipes.",
   "homepage": "https://luroa.ai/",
@@ -10,7 +10,8 @@
   },
   "license": "MIT",
   "bin": {
-    "luroa-mcp": "./bin/luroa-mcp.mjs"
+    "luroa-mcp": "./bin/luroa-mcp.mjs",
+    "luroa-remote-mcp": "./bin/luroa-remote-mcp-bridge.mjs"
   },
   "main": "./src/tools.mjs",
   "exports": {
